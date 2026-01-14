@@ -1,0 +1,19 @@
+[project]
+name = 'Attorney-Time-Billing'
+description = ''
+authors = []
+telemetry = true
+cache_dir = './.cache'
+requirements = []
+[contracts.Law-Firm-Invoicing]
+path = 'contracts/Law-Firm-Invoicing.clar'
+clarity_version = 2
+epoch = 2.5
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
